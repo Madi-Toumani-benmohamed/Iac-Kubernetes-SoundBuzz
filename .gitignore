@@ -1,0 +1,15 @@
+# Secrets / accès cluster — ne jamais commiter
+.env
+.env.*
+!.env.example
+kubeconfig
+*.kubeconfig
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+
+# Artefacts locaux
+*.log
+.DS_Store
